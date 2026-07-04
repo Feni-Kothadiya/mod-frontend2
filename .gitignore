@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.vite/
+
+# Environment files
+.env
+.env.*
+*.local
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Keep public assets trackable in git
+!public/
+!public/assets/
+!public/assets/**
+!public/assets/**/*.mcaddon
+!public/assets/**/*.mcpack
